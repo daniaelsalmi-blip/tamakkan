@@ -1,0 +1,98 @@
+{
+ "t": 1796050073853,
+ "run": "wizogh",
+ "vw": 767,
+ "score": "5/5",
+ "wrong": 0,
+ "undos": 12,
+ "zones": {
+  "dark-glow": "found",
+  "codex-grid-background": "found",
+  "gradient-text": "found",
+  "blinking-cursor": "found",
+  "marquee": "found"
+ },
+ "ms": 208965,
+ "pins": [
+  {
+   "path": "main:2>div:1",
+   "fx": 0.324468085106383,
+   "fy": 0.1256021997019443,
+   "t": 3592,
+   "opts": [
+    "Glowing halo and glowing button",
+    "Small pill label above the headline",
+    "Logos or words scrolling forever"
+   ],
+   "res": "found",
+   "label": "Glowing halo and glowing button",
+   "rule": "dark-glow",
+   "ok": true,
+   "at": 10051
+  },
+  {
+   "path": "main:2>div:1>div:1>a:4",
+   "fx": 0.43010751925263596,
+   "fy": 0.3953487013876552,
+   "t": 13016,
+   "opts": [
+    "Fake terminal with a blinking cursor",
+    "Small pill label above the headline",
+    "Faint grid lines behind the section"
+   ],
+   "res": "found",
+   "label": "Faint grid lines behind the section",
+   "rule": "codex-grid-background",
+   "ok": true,
+   "at": 16829
+  },
+  {
+   "path": "main:2>div:1>div:1>h1:2>span:1",
+   "fx": 0.8199660770535498,
+   "fy": 0.8061796377259391,
+   "t": 19991,
+   "opts": [
+    "Logos or words scrolling forever",
+    "Gradient text on the headline",
+    "Thick coloured left border on cards"
+   ],
+   "res": "found",
+   "label": "Gradient text on the headline",
+   "rule": "gradient-text",
+   "ok": true,
+   "at": 22357
+  },
+  {
+   "path": "main:2>div:1>div:1>p:1",
+   "fx": 0.0896551724137931,
+   "fy": 0.6249999751647324,
+   "t": 99451,
+   "opts": [
+    "Fake terminal with a blinking cursor",
+    "Faint grid lines behind the section",
+    "Small pill label above the headline"
+   ],
+   "res": "found",
+   "label": "Fake terminal with a blinking cursor",
+   "rule": "blinking-cursor",
+   "ok": true,
+   "at": 101315
+  },
+  {
+   "path": "main:2>div:2>div:1",
+   "fx": 0.37118356428111454,
+   "fy": 0.4500001271565755,
+   "t": 204284,
+   "opts": [
+    "Faint grid lines behind the section",
+    "Logos or words scrolling forever",
+    "Text too small to read"
+   ],
+   "res": "found",
+   "label": "Logos or words scrolling forever",
+   "rule": "marquee",
+   "ok": true,
+   "at": 206234
+  }
+ ]
+}
